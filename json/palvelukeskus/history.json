@@ -4198,5 +4198,19 @@
       "siteSettingsFlat": 108
     },
     "filename": "report-palvelukeskus-2026-11-28T04:30:49.248Z.json"
+  },
+  {
+    "timeStamp": "2026-11-29T04:30:26.532Z",
+    "summary": {
+      "total": 16,
+      "compliant": 16,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 9,
+      "failedUrls": 3,
+      "timing": "4m 14.88s",
+      "siteSettingsFlat": 108
+    },
+    "filename": "report-palvelukeskus-2026-11-29T04:30:26.532Z.json"
   }
 ]
