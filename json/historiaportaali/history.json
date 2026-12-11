@@ -2154,5 +2154,19 @@
       "siteSettingsFlat": 68
     },
     "filename": "report-historiaportaali-2026-12-10T04:30:23.752Z.json"
+  },
+  {
+    "timeStamp": "2026-12-11T04:29:21.601Z",
+    "summary": {
+      "total": 20,
+      "compliant": 20,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 12,
+      "failedUrls": 0,
+      "timing": "2m 13.92s",
+      "siteSettingsFlat": 68
+    },
+    "filename": "report-historiaportaali-2026-12-11T04:29:21.601Z.json"
   }
 ]
