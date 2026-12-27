@@ -4800,5 +4800,19 @@
       "siteSettingsFlat": 83
     },
     "filename": "report-avustukset-2026-12-26T04:17:16.745Z.json"
+  },
+  {
+    "timeStamp": "2026-12-27T04:17:23.719Z",
+    "summary": {
+      "total": 40,
+      "compliant": 40,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 15,
+      "failedUrls": 0,
+      "timing": "2m 46.59s",
+      "siteSettingsFlat": 83
+    },
+    "filename": "report-avustukset-2026-12-27T04:17:23.719Z.json"
   }
 ]
