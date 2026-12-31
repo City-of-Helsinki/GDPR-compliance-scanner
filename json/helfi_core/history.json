@@ -4926,5 +4926,19 @@
       "siteSettingsFlat": 118
     },
     "filename": "report-helfi_core-2026-12-30T04:23:13.322Z.json"
+  },
+  {
+    "timeStamp": "2026-12-31T04:24:22.148Z",
+    "summary": {
+      "total": 164,
+      "compliant": 163,
+      "nonCompliant": 1,
+      "warnings": 0,
+      "urls": 21,
+      "failedUrls": 1,
+      "timing": "5m 34.96s",
+      "siteSettingsFlat": 118
+    },
+    "filename": "report-helfi_core-2026-12-31T04:24:22.148Z.json"
   }
 ]
